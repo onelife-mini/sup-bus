@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About SUP BUS — One day. One lake. Real people behind it.</title>
+<meta name="description" content="The story behind SUP BUS — a one-day Sun Moon Lake SUP service for foreign travelers, run from Taiwan.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'lake-teal': { 900: '#0F3F4A', 700: '#1E5F6E', 500: '#4A8C9C', 100: '#DCEAEE' },
+          sand: { warm: '#E8DDC8', light: '#F5EFE4' },
+          rescue: { DEFAULT: '#FF6A3D', dark: '#E55427' },
+          ink: { 900: '#1A1A1A', 700: '#404040', 500: '#737373', 300: '#D4D4D4', 100: '#F5F5F5' },
+        },
+        fontFamily: {
+          sans: ['Inter', 'Noto Sans TC', 'system-ui', 'sans-serif'],
+          display: ['Manrope', 'Noto Sans TC', 'system-ui', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html { background: #F5EFE4; }
+  body {
+    font-family: 'Inter', 'Noto Sans TC', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .font-display { font-family: 'Manrope', 'Noto Sans TC', system-ui, sans-serif; letter-spacing: -0.03em; }
+  .eyebrow { letter-spacing: 0.16em; }
+  .tabular { font-variant-numeric: tabular-nums; }
+
+  .lang-en, .lang-zh { display: contents; }
+  html[data-lang="en"] .lang-zh { display: none !important; }
+  html[data-lang="zh"] .lang-en { display: none !important; }
+  html[data-lang="zh"] body { font-family: 'Noto Sans TC', 'Inter', system-ui, sans-serif; }
+  html[data-lang="zh"] .font-display { font-family: 'Noto Serif TC', 'Manrope', system-ui, serif; letter-spacing: -0.01em; }
+
+  .reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1);
+  }
+  .reveal-on-scroll.in-view { opacity: 1; transform: translateY(0); }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal-on-scroll { opacity: 1; transform: none; transition: none; }
+  }
+</style>
+</head>
+
+<body class="bg-sand-light text-ink-900">
+
+<!-- ───────── NAV ───────── -->
+<nav class="absolute top-0 inset-x-0 z-30 px-5 lg:px-12 py-5 lg:py-6">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <a href="/" class="font-display font-extrabold text-xl tracking-tight flex items-center gap-1.5 text-lake-teal-900">
+      <span>SUP BUS</span>
+      <span class="text-rescue text-2xl leading-none -mt-1">.</span>
+    </a>
+    <div class="flex items-center gap-5 text-sm font-medium">
+      <a href="/" class="text-ink-700 hover:text-rescue transition-colors hidden sm:inline"><span class="lang-en">Home</span><span class="lang-zh">首頁</span></a>
+      <a href="/#book" class="text-ink-700 hover:text-rescue transition-colors hidden sm:inline"><span class="lang-en">Book</span><span class="lang-zh">預約</span></a>
+      <button id="lang-toggle" type="button" class="text-ink-500 hover:text-lake-teal-900 transition text-xs eyebrow font-semibold">
+        <span class="lang-en">中文</span>
+        <span class="lang-zh">EN</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ───────── HERO ───────── -->
+<section class="pt-32 lg:pt-40 pb-16 lg:pb-24 px-6 lg:px-12">
+  <div class="max-w-5xl mx-auto">
+    <div class="reveal-on-scroll">
+      <div class="eyebrow text-xs font-bold text-rescue uppercase mb-6 flex items-center gap-3">
+        <span class="block w-10 h-px bg-rescue"></span>
+        <span class="lang-en">About SUP BUS</span><span class="lang-zh">關於 SUP BUS</span>
+      </div>
+      <h1 class="font-display font-extrabold text-5xl md:text-7xl lg:text-[5.5rem] text-lake-teal-900 leading-[0.98]">
+        <span class="lang-en">One day.<br>One lake.<br><span class="italic font-light text-lake-teal-700">Real people behind it.</span></span>
+        <span class="lang-zh">一天。<br>一座湖。<br><span class="italic font-light text-lake-teal-700">背後是真實的人。</span></span>
+      </h1>
+    </div>
+  </div>
+</section>
+
+
+<!-- ───────── STORY ───────── -->
+<section class="bg-white px-6 lg:px-12 py-20 lg:py-28">
+  <div class="max-w-3xl mx-auto">
+    <div class="reveal-on-scroll prose-lg space-y-6 text-lg text-ink-700 leading-[1.8]">
+      <p class="text-2xl lg:text-3xl font-display font-bold text-lake-teal-900 leading-tight">
+        <span class="lang-en">Most "Sun Moon Lake tours" are scams. We built the one we wished existed.</span>
+        <span class="lang-zh">市面上多數「日月潭一日遊」都是坑。我們做了一個自己會想要的版本。</span>
+      </p>
+      <p>
+        <span class="lang-en">SUP BUS started after one too many friends visiting Taiwan asked the same question: <em>"How do I do that lake thing without renting a car?"</em> Every answer was either a half-day group bus tour with twelve other people you didn't choose, or a series of unconnected bookings: HSR ticket here, shuttle pass there, SUP rental somewhere else, lunch you figure out yourself.</span>
+        <span class="lang-zh">SUP BUS 起源於太多來台灣的朋友問過同樣的問題：<em>「不租車要怎麼去那個湖？」</em>當時的選項只有兩種：跟十二個你不認識的人一起的半日 bus tour，或自己拼湊：高鐵票、接駁、SUP 租借、午餐 &mdash; 樣樣自己搞。</span>
+      </p>
+      <p>
+        <span class="lang-en">So we made the obvious thing: one booking, one price, one day, real care. We don't run our own buses &mdash; that's wasteful when Taiwan already has excellent public transport. We coordinate with Kuo-Kuang and HSR + Tourist Shuttle, pre-book your seats, meet you at the lake, run the SUP morning, feed you, photograph you, and put you back on the bus that gets you home for night-market dinner.</span>
+        <span class="lang-zh">所以我們做了最直覺的事：一筆預約、一個價格、一個完整的一天、真心對待。我們不自己開巴士 &mdash; 台灣公共運輸已經很好，自己跑車是浪費資源。我們跟國光客運和高鐵 + 台灣好行協調、代訂座位、湖邊接你、帶 SUP、吃飯、拍照、把你送回車上，晚上回家剛好夜市開門。</span>
+      </p>
+      <p>
+        <span class="lang-en">It's not a tour business. It's a logistics-and-experience business that happens to put you on water for four hours.</span>
+        <span class="lang-zh">這不是旅遊業，是物流加體驗的生意，剛好讓你在水上待 4 小時。</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ───────── VALUES ───────── -->
+<section class="bg-sand-light px-6 lg:px-12 py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto">
+    <div class="reveal-on-scroll max-w-3xl mb-14">
+      <div class="eyebrow text-xs font-bold text-rescue uppercase mb-5 flex items-center gap-3">
+        <span class="block w-10 h-px bg-rescue"></span>
+        <span class="lang-en">What we believe</span><span class="lang-zh">我們相信</span>
+      </div>
+      <h2 class="font-display font-extrabold text-3xl md:text-5xl lg:text-6xl text-lake-teal-900 leading-[1.05]">
+        <span class="lang-en">Four working principles.</span>
+        <span class="lang-zh">四條工作原則。</span>
+      </h2>
+    </div>
+
+    <div class="reveal-on-scroll grid md:grid-cols-2 gap-6 lg:gap-8">
+      <div class="bg-white rounded-2xl p-7 lg:p-8 border border-ink-100">
+        <div class="font-display font-extrabold text-3xl text-rescue tabular leading-none">01</div>
+        <h3 class="font-display font-bold text-2xl text-lake-teal-900 mt-4">
+          <span class="lang-en">Real over polished</span><span class="lang-zh">真實 &gt; 漂亮</span>
+        </h3>
+        <p class="mt-3 text-ink-700 leading-[1.7]">
+          <span class="lang-en">Our photos are of actual customers. Our food is from a real local restaurant. Our instructor is a Sun Moon Lake local, not a hired actor.</span>
+          <span class="lang-zh">我們的照片是真實客人，午餐來自真的在地餐廳，教練是日月潭在地人，不是請來的演員。</span>
+        </p>
+      </div>
+      <div class="bg-white rounded-2xl p-7 lg:p-8 border border-ink-100">
+        <div class="font-display font-extrabold text-3xl text-rescue tabular leading-none">02</div>
+        <h3 class="font-display font-bold text-2xl text-lake-teal-900 mt-4">
+          <span class="lang-en">One price, all in</span><span class="lang-zh">一個價格，全部包含</span>
+        </h3>
+        <p class="mt-3 text-ink-700 leading-[1.7]">
+          <span class="lang-en">No surprise fees, no "optional" gear charges, no tipping pressure. The price you see is what you pay.</span>
+          <span class="lang-zh">沒有意外費用、沒有「可選」裝備加價、沒有小費壓力。你看到的價格就是你付的價格。</span>
+        </p>
+      </div>
+      <div class="bg-white rounded-2xl p-7 lg:p-8 border border-ink-100">
+        <div class="font-display font-extrabold text-3xl text-rescue tabular leading-none">03</div>
+        <h3 class="font-display font-bold text-2xl text-lake-teal-900 mt-4">
+          <span class="lang-en">Small groups, always</span><span class="lang-zh">永遠小團</span>
+        </h3>
+        <p class="mt-3 text-ink-700 leading-[1.7]">
+          <span class="lang-en">Maximum 8 paddlers per day. Sometimes it's just two. Either way, you're not herd-managed.</span>
+          <span class="lang-zh">每天最多 8 人，有時只有 2 人。不管哪種，你都不會被當羊群帶。</span>
+        </p>
+      </div>
+      <div class="bg-white rounded-2xl p-7 lg:p-8 border border-ink-100">
+        <div class="font-display font-extrabold text-3xl text-rescue tabular leading-none">04</div>
+        <h3 class="font-display font-bold text-2xl text-lake-teal-900 mt-4">
+          <span class="lang-en">Fair to partners</span><span class="lang-zh">對夥伴公平</span>
+        </h3>
+        <p class="mt-3 text-ink-700 leading-[1.7]">
+          <span class="lang-en">Hotels who refer guests get a real share of revenue, not a token gift card. Local restaurants we work with get paid on time, every time.</span>
+          <span class="lang-zh">推薦客人的飯店拿到的是實際分潤，不是象徵禮券。合作餐廳每筆都按時付款，從不拖欠。</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ───────── TEAM ───────── -->
+<section class="bg-white px-6 lg:px-12 py-20 lg:py-28">
+  <div class="max-w-5xl mx-auto">
+    <div class="reveal-on-scroll">
+      <div class="eyebrow text-xs font-bold text-rescue uppercase mb-5 flex items-center gap-3">
+        <span class="block w-10 h-px bg-rescue"></span>
+        <span class="lang-en">Who runs this</span><span class="lang-zh">經營者</span>
+      </div>
+      <h2 class="font-display font-extrabold text-3xl md:text-5xl lg:text-6xl text-lake-teal-900 leading-[1.05] mb-12">
+        <span class="lang-en">A small team. A clear job.</span>
+        <span class="lang-zh">小團隊。一件清楚的事。</span>
+      </h2>
+
+      <div class="grid md:grid-cols-[180px_1fr] gap-8 items-start max-w-3xl">
+        <div class="aspect-square rounded-2xl bg-gradient-to-br from-lake-teal-700 to-lake-teal-900 flex items-center justify-center font-display font-extrabold text-white text-5xl">
+          L
+        </div>
+        <div>
+          <div class="eyebrow text-[10px] font-bold text-rescue uppercase mb-2"><span class="lang-en">Founder &amp; operator</span><span class="lang-zh">創辦人 / 營運</span></div>
+          <h3 class="font-display font-bold text-2xl lg:text-3xl text-lake-teal-900">Leo</h3>
+          <p class="mt-3 text-ink-700 leading-[1.7]">
+            <span class="lang-en">Runs OneLife Taiwan. Operates restaurants and a POS business across central and southern Taiwan. Started SUP BUS to give visiting friends a real lake day &mdash; and to put excellent local guides in front of the foreign travelers who'd never find them otherwise.</span>
+            <span class="lang-zh">經營一六堂股份。在台灣中南部營運餐廳與 POS 系統。SUP BUS 始於想讓來訪朋友有一個真正的湖上一天 &mdash; 也想讓優秀的在地教練被世界各地的遊客看見。</span>
+          </p>
+          <ul class="mt-4 text-sm text-ink-500 space-y-1.5">
+            <li><span class="lang-en">Based in Nantou &amp; Taichung</span><span class="lang-zh">駐點：南投、台中</span></li>
+            <li><span class="lang-en">Speaks Mandarin / English / Taiwanese</span><span class="lang-zh">語言：中文、英文、台語</span></li>
+            <li><span class="lang-en">Reachable on LINE @onelifesup</span><span class="lang-zh">LINE：@onelifesup</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="mt-12 text-base text-ink-500 leading-[1.7] italic max-w-2xl">
+        <span class="lang-en">Plus a rotating crew of local Sun Moon Lake instructors, a partner restaurant for lunches, a photographer for sunny days, and a backup van driver for the rare rainy reschedule. We'll introduce you to whichever of them you'll meet on your day.</span>
+        <span class="lang-zh">另外還有日月潭在地教練輪替團、合作餐廳、晴天攝影師、雨天備援司機。當天你會遇到誰，我們會提前介紹。</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ───────── CONTACT CTA ───────── -->
+<section class="bg-lake-teal-900 text-white px-6 lg:px-12 py-20 lg:py-28">
+  <div class="max-w-5xl mx-auto">
+    <div class="reveal-on-scroll grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <div class="eyebrow text-xs font-bold text-rescue uppercase mb-5"><span class="lang-en">Want to talk?</span><span class="lang-zh">想聊聊？</span></div>
+        <h2 class="font-display font-extrabold text-3xl md:text-5xl leading-[1.05]">
+          <span class="lang-en">Pick a channel.<br><span class="italic font-light text-sand-warm">We answer within 12h.</span></span>
+          <span class="lang-zh">選一個管道。<br><span class="italic font-light text-sand-warm">12 小時內回覆。</span></span>
+        </h2>
+      </div>
+      <div class="space-y-3">
+        <a href="https://line.me/R/ti/p/@onelifesup" target="_blank" rel="noopener" class="block bg-white/8 border border-white/15 hover:border-rescue/60 hover:bg-white/12 transition rounded-2xl p-5">
+          <div class="font-display font-bold">LINE</div>
+          <div class="text-sm text-white/70 mt-1 tabular">@onelifesup</div>
+        </a>
+        <a href="https://wa.me/886987678494" target="_blank" rel="noopener" class="block bg-white/8 border border-white/15 hover:border-rescue/60 hover:bg-white/12 transition rounded-2xl p-5">
+          <div class="font-display font-bold">WhatsApp</div>
+          <div class="text-sm text-white/70 mt-1 tabular">+886 987 678 494</div>
+        </a>
+        <a href="mailto:onelifetaiwan@gmail.com" class="block bg-white/8 border border-white/15 hover:border-rescue/60 hover:bg-white/12 transition rounded-2xl p-5">
+          <div class="font-display font-bold">Email</div>
+          <div class="text-sm text-white/70 mt-1">onelifetaiwan@gmail.com</div>
+        </a>
+        <a href="/" class="block text-sm text-white/60 hover:text-white pt-3">
+          <span class="lang-en">&larr; Back to the customer site</span><span class="lang-zh">&larr; 回到客戶站</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<script>
+  (function () {
+    const els = document.querySelectorAll('.reveal-on-scroll');
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(el => el.classList.add('in-view'));
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in-view');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    els.forEach(el => io.observe(el));
+  })();
+
+  (function () {
+    const root = document.documentElement;
+    const saved = (function () {
+      try { return localStorage.getItem('supbus.lang'); } catch (e) { return null; }
+    })();
+    const initial = saved || (navigator.language && navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en');
+    setLang(initial);
+
+    function setLang(lang) {
+      root.dataset.lang = lang;
+      root.lang = lang === 'zh' ? 'zh-TW' : 'en';
+      try { localStorage.setItem('supbus.lang', lang); } catch (e) {}
+      document.title = lang === 'zh'
+        ? '關於 SUP BUS — 一天，一座湖，背後是真實的人。'
+        : 'About SUP BUS — One day. One lake. Real people behind it.';
+    }
+    document.getElementById('lang-toggle')?.addEventListener('click', () => {
+      setLang(root.dataset.lang === 'zh' ? 'en' : 'zh');
+    });
+  })();
+</script>
+
+</body>
+</html>
